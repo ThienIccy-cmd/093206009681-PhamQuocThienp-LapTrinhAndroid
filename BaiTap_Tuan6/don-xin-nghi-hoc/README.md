@@ -8,7 +8,7 @@ Skill **không** kích hoạt với: "viết đơn xin việc".
 ## Cài đặt nhanh (mọi agent)
 
 ```bash
-git clone https://github.com/<TEN-GITHUB>/don-xin-nghi-hoc.git
+git clone https://github.com/ThienIccy-cmd/093206009681-PhamQuocThienp-LapTrinhAndroid.git
 cd don-xin-nghi-hoc
 ```
 
